@@ -6,7 +6,7 @@ and the coverage manifests of this run; nothing is typed by hand. Rerun to regen
 |  |  |
 | --- | --- |
 | Date | 2026-11-09T20:29:37.104Z |
-| Commit | `fbbbfc0b1ecf9515080c76654f074fdd6158a73b` |
+| Commit | `f4f54aad95a7c8a3091a495b001d9277a0c3bb88` |
 | Node | v22.23.4 |
 | Runs per suite (N) | 20 |
 | Naive fixture recorded with | `AI_SEED=409828004` |
